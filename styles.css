@@ -1,0 +1,30 @@
+#demo{
+    background-color: black;
+    color: tomato;
+}
+.btn{
+    background-color: black;
+    color: tomato;
+    border: 1px solid tomato;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+.box{
+    height: 100vh;
+    width: 50%;
+    box-sizing: border-box;
+    background-color: black;
+    justify-self: center;
+    border-radius: 10px;
+}
+input{
+    background-color: whitesmoke;
+    color: tomato;
+    border: 1px solid tomato;
+    border-radius: 5px;
+    padding: 5px;
+    width: 75%;
+    margin-top: 10px;
+    margin-left: 10px;
+
+}
